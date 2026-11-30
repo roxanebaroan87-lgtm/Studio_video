@@ -1,0 +1,120 @@
+<title>Tarifs Studio Vidéo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout : en-tête "table de montage", trois formules en colonnes, puis options en liste type timeline */
+:root{
+  --bg:#f3f4f7; --surface:#ffffff; --fg:#1b2030; --muted:#5d6478; --line:#dcdfe8;
+  --accent:#d9861a; --accent-ink:#ffffff; --track:#e8eaf1;
+  --f-display:"Archivo",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151e; --surface:#1b1f2b; --fg:#e8eaf1; --muted:#9aa1b5; --line:#2c3243;
+  --accent:#f0a43c; --accent-ink:#1b1408; --track:#232838; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151e; --surface:#1b1f2b; --fg:#e8eaf1; --muted:#9aa1b5; --line:#2c3243;
+  --accent:#f0a43c; --accent-ink:#1b1408; --track:#232838; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 56px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;gap:44px}
+header{display:grid;gap:10px}
+.tc{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;color:var(--muted);display:flex;align-items:center;gap:8px}
+.rec{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0;text-wrap:balance}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+h2{font-family:var(--f-display);font-weight:700;font-size:22px;margin:0 0 16px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.plan.hl{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.badge{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:3px 8px;border-radius:4px}
+.plan h3{font-family:var(--f-display);font-size:19px;margin:0}
+.for{color:var(--muted);font-size:14px;margin:-6px 0 0}
+.price{font-family:var(--f-display);font-weight:800;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.price small{font-family:var(--f-body);font-weight:500;font-size:13px;color:var(--muted)}
+.meta{font-family:var(--f-mono);font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;border-block:1px solid var(--line);padding-block:10px}
+.plan ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14px}
+.opts{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.opt{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 20px;border-top:1px solid var(--line);align-items:baseline}
+.opt:first-child{border-top:0}
+.opt b{font-weight:600}
+.opt span{grid-column:1;color:var(--muted);font-size:13.5px}
+.opt .p{grid-column:2;grid-row:1;font-family:var(--f-mono);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;font-size:14px;color:var(--muted)}
+.notes div{border-left:3px solid var(--track);padding-left:12px}
+.notes strong{color:var(--fg);display:block;margin-bottom:2px}
+footer{font-size:12.5px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="tc"><span class="rec"></span>TC 00:00:00:00 · GRILLE 2026</div>
+    <h1>Tarifs montage vidéo</h1>
+    <p class="lead">Trois formules selon la durée finale de la vidéo, plus des options à la carte. Les prix sont hors taxes et incluent l'export dans les formats demandés (16:9, 9:16, 1:1).</p>
+  </header>
+
+  <section>
+    <h2>Formules</h2>
+    <div class="plans">
+      <article class="plan">
+        <h3>Format court</h3>
+        <p class="for">Reels, TikTok, Shorts, teasers</p>
+        <div class="price">90 € <small>/ vidéo</small></div>
+        <div class="meta"><span>≤ 00:01:00</span><span>Livraison 3 jours</span><span>1 révision</span></div>
+        <ul>
+          <li>Coupes rythmées et transitions</li>
+          <li>Sous-titres dynamiques</li>
+          <li>Musique libre de droits</li>
+          <li>Export vertical 9:16</li>
+        </ul>
+      </article>
+      <article class="plan hl">
+        <span class="badge">Le plus demandé</span>
+        <h3>Format YouTube</h3>
+        <p class="for">Vlogs, tutoriels, interviews</p>
+        <div class="price">280 € <small>/ vidéo</small></div>
+        <div class="meta"><span>≤ 00:15:00</span><span>Livraison 5 jours</span><span>2 révisions</span></div>
+        <ul>
+          <li>Dérushage et montage complet</li>
+          <li>Habillage (titres, lower thirds)</li>
+          <li>Mixage audio et réduction de bruit</li>
+          <li>Étalonnage de base</li>
+          <li>1 Short extrait offert</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Projet pro</h3>
+        <p class="for">Entreprise, événement, mariage, clip</p>
+        <div class="price">à partir de 650 €</div>
+        <div class="meta"><span>Durée sur devis</span><span>Livraison 7 à 10 jours</span><span>3 révisions</span></div>
+        <ul>
+          <li>Montage multicaméra</li>
+          <li>Étalonnage avancé</li>
+          <li>Motion design simple</li>
+          <li>Version longue + teaser 60 s</li>
+          <li>Rendez-vous de cadrage inclus</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Options à la carte</h2>
+    <div class="opts">
+      <div class="opt"><b>Sous-titres (traduction comprise)</b><span>Fichier .srt ou incrustés, par langue</span><div class="p">+ 40 €</div></div>
+      <div class="opt"><b>Miniature YouTube</b><span>Design sur mesure, 2 propositions</span><div class="p">+ 30 €</div></div>
+      <div class="opt"><b>Motion design / animation de logo</b><span>Intro, outro ou habillage animé</span><div class="p">+ 80 €</div></div>
+      <div class="opt"><b>Déclinaisons réseaux sociaux</b><span>Recadrage 9:16 ou 1:1 d'une vidéo livrée</span><div class="p">+ 35 € / format</div></div>
+      <div class="opt"><b>Révision supplémentaire</b><span>Au-delà des révisions incluses</span><div class="p">+ 25 €</div></div>
+      <div class="opt"><b>Livraison express 48 h</b><span>Selon disponibilité</span><div class="p">+ 30 %</div></div>
+      <div class="opt"><b>Rushs au-delà de 2 h</b><span>Temps de dérushage supplémentaire</span><div class="p">+ 20 € / h de rushs</div></div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <div><strong>Acompte</strong>30 % à la commande, solde à la livraison.</div>
+    <div><strong>Fichiers</strong>Rushs envoyés par lien (Drive, WeTransfer). Archivage 30 jours après livraison.</div>
+    <div><strong>Forfait mensuel</strong>À partir de 4 vidéos par mois : −10 % sur toutes les formules.</div>
+  </section>
+
+  <footer>Tarifs indicatifs, valables au 30/11/2026. Devis gratuit pour tout projet hors formule.</footer>
+</div>
